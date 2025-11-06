@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>番茄鐘</title>
+    <style>
+        body {
+            font-family: "Microsoft JhengHei", sans-serif;
+            text-align: center;
+            background-color: #f8f9fa;
+            color: #333;
+            padding-top: 80px;
+        }
+        #timer {
+            font-size: 80px;
+            margin: 20px;
+        }
+        button {
+            background-color: #ff6b6b;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            margin: 10px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+        button:hover {
+            background-color: #ff8787;
+        }
+    </style>
+</head>
+<body>
+    <h1>🍅 番茄鐘</h1>
+    <div id="timer">25:00</div>
+    <button id="start">開始</button>
+    <button id="pause">暫停</button>
+    <button id="reset">重置</button>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
